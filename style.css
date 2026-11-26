@@ -1,0 +1,850 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef4ff;
+    color: #243b5a;
+}
+
+/* COVER PAGE */
+
+.cover {
+    width: 85%;
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 50px;
+    text-align: center;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #b7c9e0;
+    border-top: 8px solid #173b70;
+}
+
+.cover h1 {
+    color: #173b70;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.cover h2 {
+    color: #d49b35;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #56718f;
+    margin-bottom: 25px;
+}
+
+.details {
+    text-align: left;
+    line-height: 2.5;
+    font-size: 18px;
+    margin: 20px auto;
+    max-width: 400px;
+}
+
+.start {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #173b70;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+.start:hover {
+    background: #2873b9;
+}
+
+/* HEADER */
+
+header {
+    background: #173b70;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: white;
+    text-align: center;
+    padding: 18px;
+    box-shadow: 0 3px 10px #cbd8e8;
+}
+
+nav a {
+    color: #173b70;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 18px;
+}
+
+nav a:hover {
+    color: #d49b35;
+}
+
+/* HOME PAGE */
+
+main {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    text-align: center;
+    border-radius: 15px;
+}
+
+main h2 {
+    color: #173b70;
+    margin-bottom: 20px;
+}
+
+.school-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px 0 25px;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+    margin: 20px 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: #173b70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+/* SECOND PAGE */
+
+.intro {
+    max-width: 850px;
+    margin: 100px auto;
+    padding: 60px 45px;
+    background: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px #b7c9e0;
+}
+
+.intro h1 {
+    color: #173b70;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.intro h2 {
+    color: #d49b35;
+    margin-bottom: 35px;
+}
+
+.intro p {
+    font-size: 20px;
+    line-height: 1.9;
+    color: #334b69;
+    text-align: justify;
+}
+
+/* THIRD PAGE */
+
+
+/* FIX SCHOOL PHOTO PAGE */
+
+body:has(.school-photo-page) {
+    background: #eef4ff;
+}
+
+.school-photo-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+    gap: 25px;
+}
+
+.school-photo-page h1 {
+    color: #173b70;
+    font-size: 36px;
+    text-align: center;
+    margin: 0;
+}
+
+.school-photo-page img {
+    width: 85%;
+    max-width: 1000px;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.school-photo-page h2 {
+    color: #173b70;
+    text-align: center;
+    margin: 0;
+}
+
+/* FACILITIES PAGE */
+
+.facilities-page {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #b7c9e0;
+}
+
+.facilities-page h2 {
+    color: #173b70;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.facilities-page h3 {
+    color: #2873b9;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.facilities-page p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.facilities-page ol,
+.facilities-page ul {
+    padding-left: 35px;
+    line-height: 2.2;
+    font-size: 18px;
+    color: #334b69;
+}
+
+.facilities-page li {
+    padding-left: 8px;
+}
+
+.school-photo-page .start {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #173b70;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.school-photo-page .start:hover {
+    background: #2873b9;
+}
+
+/* ACTIVITIES PAGE */
+
+.activities-page {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #b7c9e0;
+}
+
+.activities-page h2 {
+    color: #173b70;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.activities-page h3 {
+    color: #2873b9;
+    margin: 30px 0 20px;
+}
+
+.activities-page p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.activities-page table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.activities-page th {
+    background: #173b70;
+    color: white;
+    padding: 15px;
+}
+
+.activities-page td {
+    padding: 15px;
+    border: 1px solid #cbd8e8;
+    text-align: center;
+}
+
+.activities-page tr:nth-child(even) {
+    background: #eef4ff;
+}
+
+.activities-page tr:hover {
+    background: #dceaff;
+}
+
+/* THANK YOU PAGE */
+
+.thankyou-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: #eef4ff;
+}
+
+.thankyou-page h1 {
+    color: #173b70;
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.thankyou-page h2 {
+    color: #2873b9;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.thankyou-page p {
+    color: #d49b35;
+    font-size: 24px;
+}
+
+.thankyou-message {
+    max-width: 600px;
+    margin-top: 30px;
+    font-size: 19px;
+    line-height: 1.8;
+    color: #334b69;
+}
+
+/* BACK BUTTON */
+
+.back-button {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #dceaff;
+    color: #173b70;
+    text-decoration: none;
+    border: 2px solid #173b70;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 15px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #173b70;
+    color: white;
+}
+
+.intro p {
+    font-size: 19px;
+    line-height: 2;
+    color: #334b69;
+    text-align: justify;
+    padding: 10px 15px;
+    letter-spacing: 0.3px;
+}
+
+/* DECORATIVE COVER PAGE */
+
+
+
+/* =====================================
+   PREMIUM PINK & GOLD COVER PAGE
+===================================== */
+
+.decorative-cover {
+    position: relative;
+    width: 95%;
+    max-width: 850px;
+    aspect-ratio: 1102 / 1427;
+    margin: 20px auto;
+    padding: 19% 17% 17%;
+
+    background-image: url("images/pink-floral-bg.png.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    gap: 10px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* PROJECT RIBBON */
+
+.decorative-cover .ribbon {
+    width: 100%;
+    max-width: 420px;
+    padding: 12px 10px;
+
+    background: linear-gradient(
+        135deg,
+        #c2185b,
+        #e75480,
+        #c2185b
+    );
+
+    color: #ffffff;
+    border: 1.5px solid #d9b66f;
+    border-radius: 5px;
+
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+
+    box-shadow: 0 3px 10px rgba(120, 50, 70, 0.15);
+}
+
+/* SCHOOL NAME */
+
+.decorative-cover .school-name {
+    color: #b08a45;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-top: 5px;
+}
+
+/* MAIN HEADING */
+
+.decorative-cover h1 {
+    color: #c2185b;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    letter-spacing: 2px;
+    margin: 5px 0;
+}
+
+.decorative-cover h2 {
+    color: #c2185b;
+    font-size: 22px;
+    letter-spacing: 1px;
+    margin: 0 0 8px;
+}
+
+/* GOLD DIVIDER */
+
+.decorative-cover .gold-divider {
+    width: 65%;
+    max-width: 180px;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #c5a05b,
+        #e5cc91,
+        #c5a05b,
+        transparent
+    );
+    margin: 2px auto 8px;
+}
+
+/* STUDENT DETAILS */
+
+.decorative-cover .student-details {
+    width: 90%;
+    max-width: 390px;
+
+    padding: 18px 25px;
+    margin: 8px auto;
+
+    background: rgba(255, 240, 246, 0.94);
+
+    border: 1.5px solid #d9b66f;
+    border-left: 5px solid #c2185b;
+    border-radius: 13px;
+
+    box-sizing: border-box;
+    text-align: left;
+
+    font-size: 16px;
+    line-height: 1.85;
+    color: #74304c;
+
+    box-shadow: 0 5px 15px rgba(130, 75, 75, 0.12);
+}
+
+.decorative-cover .student-details p {
+    margin: 4px 0;
+}
+
+.decorative-cover .student-details b {
+    color: #a66f28;
+}
+
+/* FLOWER DECORATION */
+
+.decorative-cover .bottom-decoration {
+    color: #bd9854;
+    font-size: 22px;
+    margin: 4px 0;
+}
+
+/* EXPLORE BUTTON */
+
+.decorative-cover .start {
+    display: inline-block;
+
+    background: linear-gradient(
+        135deg,
+        #c2185b,
+        #e75480
+    );
+
+    color: #ffffff;
+    padding: 13px 27px;
+
+    border: 1.5px solid #d9b66f;
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+
+    margin: 5px 0;
+
+    box-shadow: 0 4px 12px rgba(194, 24, 91, 0.20);
+    transition: all 0.3s ease;
+}
+
+.decorative-cover .start:hover {
+    background: #a91450;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(194, 24, 91, 0.25);
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    .decorative-cover {
+        width: 100%;
+        max-width: 430px;
+
+        aspect-ratio: 1102 / 1427;
+
+        margin: 0 auto;
+        padding: 16% 14% 15%;
+
+        gap: 5px;
+
+        background-size: 100% 100%;
+    }
+
+    /* RIBBON */
+
+    .decorative-cover .ribbon {
+        width: 100%;
+        padding: 8px 4px;
+
+        font-size: 10px;
+        letter-spacing: 0.8px;
+    }
+
+    /* SCHOOL NAME */
+
+    .decorative-cover .school-name {
+        font-size: 12px;
+        letter-spacing: 2.5px;
+        margin-top: 3px;
+    }
+
+    /* HEADINGS */
+
+    .decorative-cover h1 {
+        font-size: clamp(23px, 7vw, 30px);
+        letter-spacing: 1px;
+        margin: 3px 0;
+    }
+
+    .decorative-cover h2 {
+        font-size: 15px;
+        margin: 0 0 5px;
+    }
+
+    /* GOLD DIVIDER */
+
+    .decorative-cover .gold-divider {
+        width: 60%;
+        margin: 2px auto 5px;
+    }
+
+    /* STUDENT DETAILS */
+
+    .decorative-cover .student-details {
+        width: 100%;
+        padding: 10px 12px;
+        margin: 3px 0;
+
+        font-size: 12px;
+        line-height: 1.65;
+
+        border-radius: 10px;
+        border-left-width: 4px;
+    }
+
+    .decorative-cover .student-details p {
+        margin: 2px 0;
+    }
+
+    /* DECORATION */
+
+    .decorative-cover .bottom-decoration {
+        font-size: 17px;
+        margin: 2px 0;
+    }
+
+    /* BUTTON */
+
+    .decorative-cover .start {
+        padding: 10px 17px;
+        font-size: 12px;
+        margin: 3px 0;
+    }
+}
+
+/* EXTRA SMALL MOBILE SCREENS */
+
+@media screen and (max-width: 360px) {
+
+    .decorative-cover {
+        padding-left: 13%;
+        padding-right: 13%;
+        gap: 4px;
+    }
+
+    .decorative-cover .student-details {
+        font-size: 11px;
+        padding: 8px 10px;
+        line-height: 1.55;
+    }
+
+    .decorative-cover .ribbon {
+        font-size: 9px;
+    }
+
+    .decorative-cover h1 {
+        font-size: 23px;
+    }
+}
+
+/* =====================================
+   FINAL MOBILE COVER PAGE CORRECTION
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    body:has(.decorative-cover) {
+        background: #ffffff;
+        margin: 0;
+        padding: 0;
+    }
+
+    .decorative-cover {
+        width: 100%;
+        max-width: 430px;
+
+        height: auto;
+        min-height: 0;
+
+        aspect-ratio: 1102 / 1427;
+
+        margin: 0 auto;
+        padding: 16% 14% 15%;
+
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        box-sizing: border-box;
+    }
+
+}
+
+
+
+/* ACKNOWLEDGEMENT PAGE */
+
+.acknowledgement-page,
+.contents-page {
+    max-width: 950px;
+    width: 90%;
+    margin: 40px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 18px;
+    border: 1px solid #f4c2d4;
+    box-shadow: 0 5px 20px rgba(214, 51, 120, 0.10);
+}
+
+.acknowledgement-page h2,
+.contents-page h2 {
+    color: #c2185b;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.acknowledgement-text {
+    background: #fff0f6;
+    border-left: 5px solid #e75480;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.acknowledgement-text p {
+    color: #74334f;
+    font-size: 18px;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 18px;
+}
+
+.acknowledgement-text .regards {
+    text-align: center;
+    color: #d63378;
+    font-size: 23px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+.acknowledgement-text .student-sign {
+    text-align: right;
+    margin-top: 30px;
+    margin-bottom: 0;
+}
+
+/* INDEX PAGE */
+
+.index-intro {
+    text-align: center;
+    color: #74334f;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.index-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.index-table th {
+    background: #d63378;
+    color: white;
+    padding: 16px;
+    font-size: 16px;
+}
+
+.index-table td {
+    padding: 16px;
+    border: 1px solid #f2c4d5;
+    text-align: center;
+    color: #74334f;
+}
+
+.index-table tr:nth-child(even) {
+    background: #fff0f6;
+}
+
+.index-table a {
+    color: #c2185b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.index-table a:hover {
+    color: #e75480;
+    text-decoration: underline;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    .acknowledgement-page,
+    .contents-page {
+        width: 94%;
+        padding: 20px 14px;
+        margin: 20px auto;
+    }
+
+    .acknowledgement-page h2,
+    .contents-page h2 {
+        font-size: 24px;
+    }
+
+    .acknowledgement-text {
+        padding: 18px;
+    }
+
+    .acknowledgement-text p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .index-table th,
+    .index-table td {
+        padding: 9px 5px;
+        font-size: 12px;
+    }
+
+    .index-table a {
+        font-size: 12px;
+    }
+}
+
